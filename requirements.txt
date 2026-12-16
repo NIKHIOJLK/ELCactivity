@@ -1,0 +1,4 @@
+tensorflow>=2.16
+# OpenCV 5 moved the Haar cascade detector out of the main package, so stay on 4.x.
+opencv-python>=4.9,<5
+numpy

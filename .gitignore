@@ -1,0 +1,7 @@
+# dataset and trained model (large files; share the model as a GitHub Release asset)
+data/
+*.keras
+*_result.jpg
+__pycache__/
+.venv/
+venv/
